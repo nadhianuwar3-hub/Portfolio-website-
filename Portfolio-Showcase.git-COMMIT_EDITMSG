@@ -1,0 +1,10 @@
+Update styling to use a gold and black color scheme
+
+Modify CSS variables in `client/src/index.css` to implement a gold and black theme, changing background, foreground, and accent colors.
+
+Replit-Commit-Author: Agent
+Replit-Commit-Session-Id: 5d3e756d-4a05-4f55-964c-35c379976625
+Replit-Commit-Checkpoint-Type: full_checkpoint
+Replit-Commit-Event-Id: 66d0e45b-ca79-4cd9-993d-9e0aed5d0191
+Replit-Commit-Screenshot-Url: https://storage.googleapis.com/screenshot-production-us-central1/63a896a2-9532-469c-99ef-2e0a0f6cbec7/5d3e756d-4a05-4f55-964c-35c379976625/qaJjGwP
+Replit-Helium-Checkpoint-Created: true
